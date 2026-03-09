@@ -1,6 +1,6 @@
 name: "Tuya Smoke and CO Detector"
 packageKey: "it.cocix.tuya-smoke-co-v2"
-description: "Edge Driver for Tuya TS0601 _TZE284_6ycgarab Smoke + CO Detector"
+description: "Edge Driver Beta for Tuya TS0601 _TZE284_6ycgarab Smoke + CO Detector by Cocix"
 vendorSupportInformation: "Driver by Cocix - Tuya Smoke and CO Detector TS0601"
 permissions:
   zigbee: {}
