@@ -1,0 +1,15 @@
+zigbeeManufacturer:
+  - id: "TS0601/_TZE284_6ycgarab"
+    deviceProfileName: "tuya-smoke-co-v1"
+    deviceLabel: "Smoke & CO Detector"
+    manufacturer: "_TZE284_6ycgarab"
+    model: "TS0601"
+    zigbeeProfiles:
+      - 0x6878
+      - 0x0104
+    deviceIdentifiers:
+      - 0x0051
+    clusters:
+      server:
+        - 0x0000
+        - 0xEF00

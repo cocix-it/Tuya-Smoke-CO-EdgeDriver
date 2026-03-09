@@ -1,0 +1,21 @@
+name: "tuya-smoke-co-v1"
+components:
+  - id: main
+    capabilities:
+      - id: smokeDetector
+        version: 1
+      - id: carbonMonoxideDetector
+        version: 1
+      - id: battery
+        version: 1
+      - id: momentary
+        version: 1
+      - id: refresh
+        version: 1
+categories:
+  - name: Siren
+metadata:
+  deviceType: Siren
+  ocfDeviceType: x.com.st.d.siren
+  deviceTypeId: Siren
+  mnmn: SmartThingsCommunity
